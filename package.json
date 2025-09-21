@@ -1,0 +1,29 @@
+{
+  "name": "auth-better_sequelizeorm",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "npx tsup"
+  },
+  "peerDependencies": {
+    "better-auth": "^1.3.10",
+    "sequelize": "^6.37.7"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  },
+  "exports": {
+    "import": {
+      "types": "./dist/sequelize-adapter.d.mts",
+      "default": "./dist/esm/sequelize-adapter.js"
+    },
+    "require": {
+      "types": "./dist/sequelize-adapter.d.ts",
+      "default": "./dist/sequelize-adapter.js"
+    }
+  }
+}
